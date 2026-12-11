@@ -1,5 +1,9 @@
 # PHOSPHOR — Compiling Culture
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-phosphor--crt--experiencee.vercel.app-ff8a3d?style=for-the-badge)](https://phosphor-crt-experiencee.vercel.app/)
+
+**[Explore the live deployment →](https://phosphor-crt-experiencee.vercel.app/)**
+
 ## Project Overview
 
 **PHOSPHOR** is an interactive, single-file three-section landing page for a fictional creative community *"powered by the open creative web"*. Styled like a dark retro hacker workshop at night, it pairs graphite-black surfaces, warm phosphor orange, and cream monospace typography (`Sometype Mono`) with a cinematic CRT-dive sequence, a scroll-reactive 3D retro computer, and a 3D poster showcase.
@@ -41,4 +45,3 @@ Then open `http://localhost:4173` in your browser.
 ├── README.md
 └── index.html
 ```
-# phosphor-crt-experience
